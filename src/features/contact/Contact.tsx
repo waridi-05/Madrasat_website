@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { MapPin, Phone, Mail, Clock } from 'lucide-react'
 import { PageHeader } from '#/components/PageHeader'
 
-const WHATSAPP = '255626791395'
+const WHATSAPP = '255000000000'
 
 const info = [
   { icon: MapPin, label: 'Anwani', value: 'Zanzibar, Tanzania' },
